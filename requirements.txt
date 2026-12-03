@@ -1,0 +1,7 @@
+markdown-it-py==4.3.0
+mdit-py-plugins==0.7.0
+pylatexenc==2.10
+pytest==9.2.0
+rich==15.0.0
+termaid==0.14.1
+textual==6.12.0
