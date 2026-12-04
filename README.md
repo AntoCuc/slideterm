@@ -52,6 +52,16 @@ $$
 
 SlideTerm converts TeX to Unicode text in Python. Layout and macro support are limited compared with browser-based MathJax. Escape literal dollar signs with `\$`, or use code spans and fences to show TeX source.
 
+### Images
+
+Put a Markdown image on its own line, with blank lines around it.
+
+~~~markdown
+![Training workflow](images/workflow.png)
+~~~
+
+SlideTerm resolves the path from the Markdown file's directory. It displays local raster images such as PNG and JPEG as coloured terminal cells, scaled to the available width. Widen the terminal or reduce its font size to give screenshots more cells and improve detail. Small text inside an image may still be difficult to read. Remote URLs, unsupported or missing files, and output without colour use the image's text placeholder.
+
 ## Tests
 
 Run the suite from the project directory after installing the requirements.

@@ -106,6 +106,8 @@ flowchart TD
 
 At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum.
 
+![Pixel-art mountain landscape](sample-image.png)
+
 ```mermaid
 sequenceDiagram
     participant A as Duis
